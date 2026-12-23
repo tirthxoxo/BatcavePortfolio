@@ -39,9 +39,57 @@ const projects = [
     status: "CURRENT MISSION",
     repo: GITHUB,
   },
+  {
+    number: "04",
+    name: "Expense Tracker",
+    category: "FULL-STACK DEVELOPMENT",
+    filter: "WEB",
+    description:
+      "Full-stack expense tracker with JWT authentication, per-user transactions and live balance tracking.",
+    technologies: ["Node.js", "Express", "JWT"],
+    accent: "blue",
+    status: "LIVE DEMO",
+    repo: "https://github.com/tirthxoxo/expense-tracker-fullstack",
+  },
+  {
+    number: "05",
+    name: "Android Notes App",
+    category: "ANDROID DEVELOPMENT",
+    filter: "ANDROID",
+    description:
+      "Native Android notes app with search, pin and delete, built with Kotlin and Jetpack Compose.",
+    technologies: ["Kotlin", "Jetpack Compose", "Material 3"],
+    accent: "gold",
+    status: "LIVE DEMO",
+    repo: "https://github.com/tirthxoxo/android-notes-app",
+  },
+  {
+    number: "06",
+    name: "DSA Solutions",
+    category: "PROBLEM SOLVING",
+    filter: "DSA",
+    description:
+      "11 Java solutions organized by topic — arrays, strings, linked list, trees and DP — with complexity analysis.",
+    technologies: ["Java", "DSA", "Algorithms"],
+    accent: "purple",
+    status: "ACTIVE FILE",
+    repo: "https://github.com/tirthxoxo/dsa-solutions",
+  },
+  {
+    number: "07",
+    name: "Professional Portfolio",
+    category: "WEB DEVELOPMENT",
+    filter: "WEB",
+    description:
+      "Clean professional portfolio showcasing skills, projects and education. Live at tirthxoxo.github.io.",
+    technologies: ["HTML5", "CSS3", "Responsive"],
+    accent: "blue",
+    status: "LIVE SITE",
+    repo: "https://github.com/tirthxoxo/tirthxoxo.github.io",
+  },
 ];
 
-const filters = ["ALL MISSIONS", "AI / ML", "WEB"];
+const filters = ["ALL MISSIONS", "AI / ML", "WEB", "ANDROID", "DSA"];
 
 function ProjectArtwork({ project }) {
   return (
