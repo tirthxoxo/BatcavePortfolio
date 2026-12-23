@@ -152,6 +152,7 @@ function App() {
         </a>
 
         <nav aria-label="Main navigation">
+          <a href="#dashboard">DASHBOARD</a>
           <a href="#about">ABOUT</a>
           <a href="#skills">ARSENAL</a>
           <a href="#projects">MISSIONS</a>
@@ -267,6 +268,23 @@ function App() {
               INTELLIGENCE MEETS CREATIVITY <b>✳</b>
             </span>
           ))}
+        </div>
+      </section>
+
+      <section className="section dashboard-section" id="dashboard">
+        <div className="section-heading">
+          <span className="section-kicker">00 / BATCOMPUTER DASHBOARD</span>
+          <h2>Dashboard</h2>
+          <p>Maximalism command center — live mission stats at a glance.</p>
+        </div>
+        <div className="dash-grid">
+          <article className="dash-card dash-hero"><span>OPERATIVE</span><strong>Tirth Darji</strong><p>Full-Stack • Web • Android • Software</p><em>🟢 Open to internships &amp; freelance</em></article>
+          <article className="dash-card"><span>MISSIONS</span><strong>7</strong><p>Projects deployed</p></article>
+          <article className="dash-card"><span>ARSENAL</span><strong>35+</strong><p>Technologies</p></article>
+          <article className="dash-card"><span>DSA SOLVED</span><strong>11</strong><p>Java problems</p></article>
+          <article className="dash-card"><span>DEV AREAS</span><strong>4</strong><p>Full-stack / Web / Android / Software</p></article>
+          <article className="dash-card dash-wide"><span>UI STYLES DEPLOYED</span><p>Neumorphism · Claymorphism · Brutalism · Maximalism · Glassmorphism</p></article>
+          <article className="dash-card dash-wide"><span>QUICK ACCESS</span><p><a href="https://tirthxoxo.github.io/">Professional Portfolio ↗</a> · <a href="https://tirthxoxo.github.io/demos/">Live Demos ↗</a> · <a href="https://github.com/tirthxoxo">GitHub ↗</a></p></article>
         </div>
       </section>
 
