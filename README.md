@@ -1,16 +1,40 @@
-# React + Vite
+# 🦇 Batcave Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website of **Tirth Darji** — Computer Engineering student at Shree Swaminarayan Institute of Technology.
 
-Currently, two official plugins are available:
+A dark, Batman-inspired portfolio built to showcase projects, skills, and the journey into full-stack, web, Android, and software development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
 
-## React Compiler
+- **React 19** — UI library
+- **Vite** — build tool & dev server
+- **JavaScript (ES6+)**
+- **CSS3** — custom styling & animations
+- **ESLint** — code quality
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Run Locally
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/tirthxoxo/BatcavePortfolio.git
+cd BatcavePortfolio
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open the local URL Vite prints (usually `http://localhost:5173`).
+
+## 📦 Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## 👤 Author
+
+**Tirth Darji** — [@tirthxoxo](https://github.com/tirthxoxo)
+Computer Engineering, Shree Swaminarayan Institute of Technology
+
+## 📄 License
+
+This project is open source and available for learning purposes.
