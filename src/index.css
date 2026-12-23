@@ -2215,3 +2215,12 @@ textarea {
     font-size: 8px;
   }
 }
+/* Batcomputer Dashboard — Maximalism bento */
+.dash-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.dash-card{background:linear-gradient(145deg,rgba(245,197,66,.14),rgba(255,255,255,.04));border:1px solid rgba(245,197,66,.45);border-radius:22px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.15);backdrop-filter:blur(14px)}
+.dash-card span{font-size:11px;letter-spacing:.22em;color:#f5c542;font-weight:800}
+.dash-card strong{display:block;font-size:42px;margin:8px 0;color:#fff}
+.dash-card p{color:#d6d3c8;margin:0}.dash-card a{color:#f5c542;font-weight:700}
+.dash-hero{grid-column:span 2}.dash-hero strong{font-size:34px}.dash-hero em{color:#4ade80;font-style:normal;font-weight:700}
+.dash-wide{grid-column:span 2}
+@media(max-width:900px){.dash-grid{grid-template-columns:repeat(2,1fr)}.dash-hero,.dash-wide{grid-column:span 2}}
