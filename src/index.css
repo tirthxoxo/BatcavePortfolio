@@ -1936,7 +1936,8 @@ main {
 
 .bat-emblem-icon {
   display: block;
-  width: 68px;
+  width: 96px;
+  transform: rotate(-45deg);
   max-width: 80%;
   height: auto;
   overflow: visible;
@@ -2088,7 +2089,7 @@ textarea {
   }
 
   .bat-emblem-icon {
-    width: 56px;
+    width: 82px;
   }
 
   /* Sections */
