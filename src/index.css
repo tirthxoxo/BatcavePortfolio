@@ -2233,3 +2233,18 @@ html,body{overflow-x:hidden;max-width:100%}
 @media(max-width:480px){.dash-grid{grid-template-columns:minmax(0,1fr)}.dash-hero,.dash-wide{grid-column:span 1}}
 
 .brand-logo{height:34px;width:auto;display:block;filter:drop-shadow(0 0 8px rgba(215,182,108,.45))}
+
+/* DASHBOARD — mission-file style matching hero */
+.dashboard-section{position:relative;background-image:linear-gradient(#343b4514 1px,transparent 1px),linear-gradient(90deg,#343b4514 1px,transparent 1px);background-size:32px 32px}
+.dashboard-section .section-heading h2{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(44px,7vw,84px);line-height:.95}
+.dash-grid{gap:1px;background:#d7b66c33;border:1px solid #d7b66c55;padding:1px}
+.dash-card{border-radius:0;border:none;background:linear-gradient(160deg,#101318,#090b0e);padding:26px 24px;position:relative;overflow:hidden}
+.dash-card::before{content:"";position:absolute;top:0;left:0;width:34px;height:3px;background:var(--gold)}
+.dash-card::after{content:"";position:absolute;right:10px;top:10px;width:14px;height:14px;border-top:1px solid #d7b66c88;border-right:1px solid #d7b66c88}
+.dash-card span{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.3em;text-transform:uppercase}
+.dash-card strong{font-family:'Barlow Condensed',sans-serif;font-size:76px;line-height:.95;font-weight:800;text-transform:uppercase}
+.dash-hero strong{font-size:52px}
+.dash-card p{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.dash-card em{color:#4ade80;font-style:normal;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.dash-card a{color:var(--gold);text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+@media(max-width:650px){.dash-card strong{font-size:56px}.dash-hero strong{font-size:42px}}
