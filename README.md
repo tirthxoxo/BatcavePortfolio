@@ -39,3 +39,15 @@ npm run dev
 
 ## Author
 **Tirth Darji** — [@tirthxoxo](https://github.com/tirthxoxo) · https://tirthxoxo.github.io
+
+## Languages & architecture
+- **React + JavaScript** — Batcave UI, missions, terminal
+- **TypeScript** — `src/data/dashboard.ts` typed dashboard data + `src/components/DashboardStats.tsx` component (tsconfig included, Vite build verified)
+- **CSS** — maximalism theme system
+
+### Run locally
+```bash
+npm install
+npm run dev
+npm run build
+```
